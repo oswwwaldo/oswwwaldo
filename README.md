@@ -8,17 +8,49 @@
 - 📖 Currently reading Automate the Boring Stuff with Python and System Design Interview
 - 🐎 Currently enrolled as a fellow for the 2026 Software Engineering cohort for the Marcy Lab School
 - 👯 I’m looking to collaborate on web projects, preferably, but would love anything! Even if it's some chess club or something.
-- 📫 How to reach me: ofdelossantosa@gmail.com || discord: @mooonlightontheriver 
+- 📫 How to reach me: hi@oswwwaldo.com || discord: @mooonlightontheriver 
 - [me when](https://youtube.com/shorts/j2gMUI3Qkbw)
-
+  
 
 thank you for coming to my tedtalk <img src="https://github.com/user-attachments/assets/24584f29-5cf8-4e1f-8526-74cce1df84b4" width="30" height="20">
 
 <!--
-Would like to get into a mentorship at the Linux Foundation or with Major League Hacking
+GOALS
 
-Finished:
-A Philosophy for Software Design
+  CORE
+  InternetArchive / OpenLibrary
+  
+  NYC Mesh / MeshDB
+  
+  Cloudflare / workers-py (django-cf)
+  
+  SIDE
+  Josverl / micropython-stubs
+  
+  Cloudflare / cloudflare-docs
+  
+  Google / Bumble
+  
+  hbldh / Bleak
+  
+  Fastly / compute-sdk-python
+  
+  LATER
+  Django / Django
+  
+  OPTIONAL
+  Honeynet / GreedyBear
+
+  Mentorship from the Linux Foundation
+  Fellowship with Major League Hacking
+  Google Summer of Code Contributor
+
+  Finished:
+  A Philosophy for Software Design
+
+-->
+
+<!--
 
 - - 🔭 Currently working on Professor Quack.py, a discord bot, as well as a rate limiter library with a Redis clone
 - 🌅 Future planned projects: Portfolio, Marcy LMS Tasks, Nunchi Health and something with Raspberry Pi
