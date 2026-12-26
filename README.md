@@ -15,10 +15,12 @@
 thank you for coming to my tedtalk <img src="https://github.com/user-attachments/assets/24584f29-5cf8-4e1f-8526-74cce1df84b4" width="30" height="20">
 
 
+<!-- 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
   <img src="./header-light.svg" width="100%" alt="Oswaldo De Los Santos, shown as a role-playing game character sheet">
-</picture>
+</picture> 
+-->
 
 <!--
 GOALS
