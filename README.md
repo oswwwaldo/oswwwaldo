@@ -5,7 +5,7 @@
 <!-- # It looks like you're looking for an engineer. Would you like help? 📎 -->
 ## It looks like you've found Oswaldo's profile. Would you like help? 📎
 
-I'm Oswaldo De Los Santos, a fellow in the [Marcy Lab School](https://www.marcylabschool.org/)'s 2026 Software Engineering cohort in Brooklyn, NY. For about two years, I've also volunteered as acting Technical Director at [Nunchi Health](https://www.nunchihealth.org/), a nonprofit dedicated to peer-to-peer mental health and advocacy for immigrant minority youth.
+Hi! I'm [Oswaldo De Los Santos](https://www.linkedin.com/in/oswwwaldo/), a fellow in the [Marcy Lab School](https://www.marcylabschool.org/)'s 2026 Software Engineering cohort in Brooklyn, NY. For about two years, I've also volunteered as acting Technical Director at [Nunchi Health](https://www.nunchihealth.org/), a nonprofit dedicated to peer-to-peer mental health and advocacy for immigrant minority youth.
 
 ### 🔭 What I'm building
 
