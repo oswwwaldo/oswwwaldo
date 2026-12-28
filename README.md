@@ -1,9 +1,11 @@
 <img width="200" height="194" alt="clippy" src="https://github.com/user-attachments/assets/2dc4cdef-1388-4adc-ae8d-1018ca82fb8c" /> [![GitHub Streak](https://streak-stats.demolab.com/?user=oswwwaldo)](https://git.io/streak-stats) 
  
 <!-- # Hi, I'm Oswaldo 👋🐎 -->
-# It looks like you're trying to view a GitHub profile 📎
+<!-- # It looks like you're trying to view a GitHub profile📎  -->
+<!-- # It looks like you're looking for an engineer. Would you like help? 📎 -->
+## It looks like you've found Oswaldo's profile. Would you like help? 📎
 
-I'm a fellow in the Marcy Lab School's 2026 Software Engineering cohort, based in New York City. For about two years, I've also volunteered as acting Technical Director at Nunchi Health — a nonprofit dedicated to peer-to-peer mental health and advocacy for immigrant minority youth.
+I'm Oswaldo De Los Santos, a fellow in the [Marcy Lab School](https://www.marcylabschool.org/)'s 2026 Software Engineering cohort in Brooklyn, NY. For about two years, I've also volunteered as acting Technical Director at [Nunchi Health](https://www.nunchihealth.org/), a nonprofit dedicated to peer-to-peer mental health and advocacy for immigrant minority youth.
 
 ### 🔭 What I'm building
 
@@ -11,6 +13,7 @@ I'm a fellow in the Marcy Lab School's 2026 Software Engineering cohort, based i
 - **[BLE Device Scanner](https://github.com/oswwwaldo/pico-bc-ble-device-scanner)**: a Raspberry Pi Pico research project on what nearby devices broadcast, and traceability attacks
 - **[Marcy LMS Tasks](https://github.com/oswwwaldo/marcy-lms-tasks)**: a Chrome extension that syncs Marcy LMS assignments to Google Tasks through JSON triggers and Google's APIs.
 - **[Marcy SWE Suite](https://github.com/oswwwaldo/professor-quack-py)**: a Python quiz app, growing from a CLI into an API and a Discord bot.
+- **[oswwwaldo.com](https://oswwwaldo.com/)**: my personal portfolio/website, coded by hand and still in development.
 
 ### 🌱 What I'm up to
 
@@ -23,7 +26,7 @@ I'm a fellow in the Marcy Lab School's 2026 Software Engineering cohort, based i
 
 I'm looking to collaborate on web projects, preferably, but would love anything! Even if it's some chess club or something.
 
-📫 [hi@oswwwaldo.com](mailto:hi@oswwwaldo.com) · Discord: `@mooonlightontheriver` ([me when](https://youtube.com/shorts/j2gMUI3Qkbw))
+📫 Email: [hi@oswwwaldo.com](mailto:hi@oswwwaldo.com) · Discord: `@mooonlightontheriver` ([me when](https://youtube.com/shorts/j2gMUI3Qkbw))
 
 thank you for coming to my tedtalk <img src="https://github.com/user-attachments/assets/24584f29-5cf8-4e1f-8526-74cce1df84b4" width="30" height="20">
 
