@@ -13,7 +13,7 @@ I am currently enrolled as a fellow for the 2026 Software Engineering cohort for
 
 ### 🌱 What I'm up to
 
-- 🌱 Currently learning Python, data structures, networking and systems design
+- 🖥️ Currently learning Python, data structures, networking and systems design
 - 🫆 Gaslighting myself into thinking NeetCode 250 is fun (target: finished by August 1st, 2027)
 - 🦅 Studying Adrian Cantrill's tech fundamentals course, with ambition to pass SAA-C03 and DVA-C03 someday soon!
 - 📖 Reading *Automate the Boring Stuff with Python* and *System Design Interview*
