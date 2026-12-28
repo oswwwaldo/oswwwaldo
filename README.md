@@ -1,7 +1,8 @@
 <img width="200" height="194" alt="clippy" src="https://github.com/user-attachments/assets/2dc4cdef-1388-4adc-ae8d-1018ca82fb8c" /> [![GitHub Streak](https://streak-stats.demolab.com/?user=oswwwaldo)](https://git.io/streak-stats) 
 
 # hello there world
-- 🔭 Currently working on Marcy LMS Tasks, Marcy SWE Suite, BLE Scanner, Nunchi Health and my personal portfolio
+<!-- - 🔭 Currently working on Marcy LMS Tasks, Marcy SWE Suite, BLE Scanner, Nunchi Health and my personal portfolio -->
+- 🔭 Currently working on BLExplain, a Raspberry Pi BLE research project / experiment and Marcy LMS Tasks
 - 🌱 Currently learning Python, data structures, networking and systems design
 - 🫆 Currently gaslighting myself into thinking NeetCode 250 is fun — target is to finish by August 1st, 2027
 - 🦅 Currently studying Adrian Cantrill's tech fundamentals course, with ambition to pass SAA-C03 and DVA-C03 someday soon!
