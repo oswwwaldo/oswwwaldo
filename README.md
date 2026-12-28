@@ -1,8 +1,9 @@
 <img width="200" height="194" alt="clippy" src="https://github.com/user-attachments/assets/2dc4cdef-1388-4adc-ae8d-1018ca82fb8c" /> [![GitHub Streak](https://streak-stats.demolab.com/?user=oswwwaldo)](https://git.io/streak-stats) 
  
-# Hi, I'm Oswaldo 👋🐎
+<!-- # Hi, I'm Oswaldo 👋🐎 -->
+# It looks like you're trying to view a GitHub profile 📎
 
-I am currently enrolled as a fellow for the 2026 Software Engineering cohort for the Marcy Lab School, I am based in New York City. I have been the acting Technical Director at Nunchi Health for about two years now, volunteering my time and working in a team.  
+I'm a fellow in the Marcy Lab School's 2026 Software Engineering cohort, based in New York City. For about two years, I've also volunteered as acting Technical Director at Nunchi Health — a nonprofit dedicated to peer-to-peer mental health and advocacy for immigrant minority youth.
 
 ### 🔭 What I'm building
 
