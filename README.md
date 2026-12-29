@@ -30,6 +30,9 @@ I'm looking to collaborate on web projects, preferably, but would love anything!
 
 thank you for coming to my tedtalk <img src="https://github.com/user-attachments/assets/24584f29-5cf8-4e1f-8526-74cce1df84b4" width="30" height="20">
 
+![](https://komarev.com/ghpvc/?username=oswwwaldo&abbreviated=true&base=0&label=visitors&color=4577e5)
+<!--- since December 28th, 2026 -->
+
 <!-- 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
