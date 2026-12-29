@@ -20,6 +20,7 @@ Hi! I'm [Oswaldo De Los Santos](https://www.linkedin.com/in/oswwwaldo/), a fello
 - 🖥️ Currently learning Python, data structures, networking and systems design
 - 🫆 Gaslighting myself into thinking NeetCode 250 is fun (target: finished by August 1st, 2027)
 - 🦅 Studying Adrian Cantrill's tech fundamentals course, with ambition to pass SAA-C03 and DVA-C03 someday soon!
+- 🐎 Interested in backend systems, cloud infrastructure, edge computing, networking, software design and systems design
 - 📖 Reading *Automate the Boring Stuff with Python* and *System Design Interview*
 
 ### 👯 Let's build something
