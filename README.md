@@ -9,7 +9,7 @@ Hi! I'm [Oswaldo De Los Santos](https://www.linkedin.com/in/oswwwaldo/), a fello
 
 ### 🔭 What I'm building
 
-- **[BLExplain](https://pypi.org/project/blexplain/)**: a Python package that explains what's inside a Bluetooth Low Energy payload. Early release, parsing still in progress.
+- **[BLExplain](https://pypi.org/project/blexplain/)**: a Python package that explains what's inside a Bluetooth Low Energy payload. 
 - **[BLE Device Scanner](https://github.com/oswwwaldo/pico-bc-ble-device-scanner)**: a Raspberry Pi Pico research project on what nearby devices broadcast, and traceability attacks
 - **[Marcy LMS Tasks](https://github.com/oswwwaldo/marcy-lms-tasks)**: a Chrome extension that syncs Marcy LMS assignments to Google Tasks through JSON triggers and Google's APIs.
 - **[Marcy SWE Suite](https://github.com/oswwwaldo/professor-quack-py)**: a Python quiz app, growing from a CLI into an API and a Discord bot.
