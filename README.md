@@ -1,10 +1,15 @@
 <img width="200" height="194" alt="clippy" src="https://github.com/user-attachments/assets/2dc4cdef-1388-4adc-ae8d-1018ca82fb8c" /> [![GitHub Streak](https://streak-stats.demolab.com/?user=oswwwaldo)](https://git.io/streak-stats) 
  
-<!-- # Hi, I'm Oswaldo 👋🐎 -->
+<!-- ## Hi, I'm Oswaldo 👋🐎 -->
 <!-- # It looks like you're trying to view a GitHub profile📎  -->
-<!-- # It looks like you're looking for an engineer. Would you like help? 📎 -->
-### 📎 It looks like you've found Oswaldo's profile. Would you like help? 
+<!-- ###### It looks like you're looking for a software engineer. Would you like help? 📎 -->
+<!-- ###### It looks like you're looking for a software engineer. Would you like help? 📎 -->
 
+<details>
+<!-- <summary><b>It looks like you're looking for a software engineer. Would you like help? 📎</b></summary> -->
+<summary><h2>It looks like you're looking for a software engineer. Would you like help? 📎</h2></summary>
+ 
+---
 Hi! I'm [Oswaldo De Los Santos](https://www.linkedin.com/in/oswwwaldo/), a fellow in the [Marcy Lab School](https://www.marcylabschool.org/)'s 2026 Software Engineering cohort in Brooklyn, NY. For about two years, I've also volunteered as acting Technical Director at [Nunchi Health](https://www.nunchihealth.org/), a nonprofit dedicated to peer-to-peer mental health and advocacy for immigrant minority youth.
 
 ### 🔭 What I'm building
@@ -33,6 +38,8 @@ thank you for coming to my tedtalk <img src="https://github.com/user-attachments
 
 ![](https://komarev.com/ghpvc/?username=oswwwaldo&abbreviated=true&base=0&label=visitors&color=4577e5)
 <!--- since December 28th, 2026 -->
+
+</details>
 
 <!-- 
 <picture>
