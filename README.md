@@ -10,7 +10,7 @@
 <summary><h2>It looks like you're looking for a software engineer. Would you like help? 📎</h2></summary>
  
 ---
-Hi! I'm [Oswaldo De Los Santos](https://www.linkedin.com/in/oswwwaldo/), a fellow in the [Marcy Lab School](https://www.marcylabschool.org/)'s 2026 Software Engineering cohort in Brooklyn, NY. For about two years, I've also volunteered as acting Technical Director at [Nunchi Health](https://www.nunchihealth.org/), a nonprofit dedicated to peer-to-peer mental health and advocacy for immigrant minority youth.
+Hi! I'm [Oswaldo De Los Santos](https://www.linkedin.com/in/oswwwaldo/), a fellow in the [Marcy Lab School](https://www.marcylabschool.org/)'s 2026 Software Engineering cohort in Brooklyn, NY. For about two years, I've also volunteered as acting Technical Director at [Nunchi Health](https://www.nunchihealth.org/), a nonprofit dedicated to peer-to-peer mental health and advocacy for immigrant minority youth. 
 
 ### 🔭 What I'm building
 
@@ -27,6 +27,50 @@ Hi! I'm [Oswaldo De Los Santos](https://www.linkedin.com/in/oswwwaldo/), a fello
 - 🦅 Studying Adrian Cantrill's tech fundamentals course, with ambition to pass SAA-C03 and DVA-C03 someday soon!
 - 🐎 Interested in backend systems, cloud infrastructure, edge computing, networking, software design and systems design
 - 📖 Reading *Automate the Boring Stuff with Python* and *System Design Interview*
+<!--
+<details>
+<summary><h3>🧰 Tech Stack </h3></summary>
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4B5563?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+**Frontend and design**
+
+![Astro.js](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![React.js](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=gsap&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+**Backend and data**
+
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-0A0A0A?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+
+**Infrastructure, hardware and tools**
+
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![PostHog](https://img.shields.io/badge/PostHog-000000?style=for-the-badge&logo=posthog&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+</details>
+-->
 
 ### 👯 Let's build something
 
